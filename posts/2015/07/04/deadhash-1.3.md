@@ -54,4 +54,5 @@ If you find any bugs, or if you have any questions, feel free to contact us !
 
 ## Download
 
-You can download DeadHash by clicking on the following link: <a href="/software/deadhash">Download</a>
+You can download DeadHash by clicking on the following link:
+[DeadHash](https://codedead.com/software/deadhash)

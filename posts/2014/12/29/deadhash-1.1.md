@@ -34,8 +34,8 @@ DeadHash 1.1 has just been released! We’ve changed and added a lot of things, 
 ## Download
 
 You can download the latest version of DeadHash by clicking on the following link:
-<a href="/software/deadhash">DeadHash</a>
+[DeadHash](https://codedead.com/software/deadhash)
 
 ## Other
 
-Feel free to contact us if you have any questions or if you need help.
+Feel free to [contact us](/contact) if you have any questions or if you need help.

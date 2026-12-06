@@ -38,8 +38,8 @@ For a full list of changes, please take a look at the changelog below.
 ## Download
 
 You can download the latest version of DeadHash by clicking on the following link:
-<a href="/software/DeadHash">DeadHash</a>
+[DeadHash](https://codedead.com/software/deadhash)
 
 ## Other
 
-Feel free to contact us if you have any questions or if you need help.
+Feel free to [contact us](/contact) if you have any questions or if you need help.

@@ -20,8 +20,8 @@ DeadHash 2.0.2 has just been released. This release is mainly intended to fix se
 ## Download
 
 You can download the latest version of DeadHash by clicking on the following link:
-<a href="/software/DeadHash">DeadHash</a>
+[DeadHash](https://codedead.com/software/deadhash)
 
 ## Other
 
-Feel free to contact us if you have any questions or if you need help.
+Feel free to [contact us](/contact) if you have any questions or if you need help.
