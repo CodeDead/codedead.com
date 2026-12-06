@@ -1,43 +1,15 @@
 import React, { useContext, useEffect } from 'react';
 import Head from 'next/head';
 import Link from 'next/link';
-import {
-  IconBrandAndroid,
-  IconBrandGithub,
-  IconBrandGooglePlay,
-  IconBrandWindows,
-  IconDeviceDesktop,
-  IconDownload,
-  IconGauge,
-  IconHeart,
-  IconInfoCircle,
-  IconLockHeart,
-  IconMath,
-  IconQuote,
-  IconTerminal2,
-  IconZip,
-} from '@tabler/icons-react';
+import { IconBrandAndroid, IconBrandFinder, IconBrandGithub, IconBrandGooglePlay, IconBrandWindows, IconDeviceDesktop, IconDownload, IconGauge, IconHeart, IconInfoCircle, IconLockHeart, IconMath, IconQuote, IconTerminal2, IconZip } from '@tabler/icons-react';
 import { Carousel } from '@mantine/carousel';
-import {
-  Badge,
-  Button,
-  Card,
-  Center,
-  Container,
-  Grid,
-  Group,
-  Image,
-  List,
-  SimpleGrid,
-  Text,
-  Title,
-  useMantineTheme,
-} from '@mantine/core';
+import { Badge, Button, Card, Center, Checkbox, Container, Grid, Group, Image, List, SimpleGrid, Stack, Text, Title, useMantineTheme } from '@mantine/core';
 import FeatureCard from '../../../components/FeatureCard';
 import FloatingDownloadButton from '../../../components/FloatingDownloadButton';
 import { MainContext } from '../../../contexts/MainContextProvider';
 import { setPageIndex } from '../../../reducers/MainReducer/Actions';
 import classes from '../../../public/title.module.css';
+
 
 const DeadHash = () => {
   const theme = useMantineTheme();
@@ -103,6 +75,22 @@ const DeadHash = () => {
                   alt="DeadHash text"
                 />
               </Carousel.Slide>
+              <Carousel.Slide>
+                <Image
+                  radius="md"
+                  fit="contain"
+                  src="/deadhash/light.webp"
+                  alt="DeadHash Light theme"
+                />
+              </Carousel.Slide>
+              <Carousel.Slide>
+                <Image
+                  radius="md"
+                  fit="contain"
+                  src="/deadhash/settings.webp"
+                  alt="DeadHash settings"
+                />
+              </Carousel.Slide>
             </Carousel>
           </Card>
 
@@ -114,25 +102,39 @@ const DeadHash = () => {
 
           <Card shadow="sm" padding="lg" radius="md" mt={20} withBorder>
             <Text size="md">
-              DeadHash is a free and open source tool for hashing files and text in a matter of
-              seconds. Supported hashes:
+              DeadHash is a free and open-source desktop utility for calculating and verifying file
+              and text hashes and checksums using fast, parallel native Rust implementations.
+            </Text>
+
+            <Text size="md" mt={10}>
+              Key features:
             </Text>
 
             <List mt={10}>
-              <List.Item>MD4</List.Item>
-              <List.Item>MD5</List.Item>
-              <List.Item>SHA-1</List.Item>
-              <List.Item>SHA-224</List.Item>
-              <List.Item>SHA-256</List.Item>
-              <List.Item>SHA-384</List.Item>
-              <List.Item>SHA-512</List.Item>
-              <List.Item>RIPEMD-160</List.Item>
-              <List.Item>CRC32</List.Item>
+              <List.Item>
+                Supports SHA-224, SHA-256, SHA-384, SHA-512, SHA3-256, SHA3-512, BLAKE2b-512,
+                BLAKE2s-256, BLAKE3, MD4, MD5, SHA-1, RIPEMD-160, CRC1, CRC8, CRC16, CRC24, CRC32,
+                and XXH3-64
+              </List.Item>
+              <List.Item>
+                Multi-core streaming file hashing with live progress, cancellation, and throughput
+                statistics
+              </List.Item>
+              <List.Item>
+                Case-insensitive hash comparison with match and mismatch indicators
+              </List.Item>
+              <List.Item>
+                Atomic export of calculated hashes to CSV, JSON, HTML, and plain text
+              </List.Item>
+              <List.Item>One-click VirusTotal lookup for calculated file hashes</List.Item>
+              <List.Item>
+                Automatic Light and Dark theme detection with localization in 11 languages
+              </List.Item>
             </List>
 
             <Text size="md" mt={10}>
               DeadHash respects your privacy, is open-source and does not collect any data. It is
-              available for Android, Linux and Windows.
+              available for Android, Linux, macOS and Windows.
             </Text>
           </Card>
 
@@ -150,12 +152,12 @@ const DeadHash = () => {
             />
             <FeatureCard
               title="Formats"
-              description="MD4, MD5, SHA-1, SHA-224, SHA-256, SHA-384, SHA-512, RIPEMD-160 and CRC32 are all supported out of the box."
+              description="MD4, MD5, SHA-1, SHA-224, SHA-256, SHA-384, SHA-512, RIPEMD-160, CRC32 and more are supported out of the box."
               icon={<IconMath size={50} stroke={2} color={theme.colors.blue[6]} />}
             />
             <FeatureCard
               title="Cross-platform"
-              description="DeadHash is available for Android, Linux and Windows, offering a similar look and feel on all platforms. Additionally, DeadHash can be compiled manually to run on macOS."
+              description="DeadHash is available for Android, Linux, macOS and Windows, offering a similar look and feel on all platforms."
               icon={<IconDeviceDesktop size={50} stroke={2} color={theme.colors.blue[6]} />}
             />
             <FeatureCard
@@ -221,7 +223,7 @@ const DeadHash = () => {
               </Center>
               <Button
                 component="a"
-                href="https://github.com/CodeDead/DeadHash-js/releases/download/v2.2.3/DeadHash.Setup.2.2.3.exe"
+                href="https://github.com/CodeDead/DeadHash-js/releases/download/v3.0.0/DeadHash_3.0.0_x64-setup.exe"
                 target="_blank"
                 rel="noreferrer noopener"
                 leftSection={<IconBrandWindows size={20} />}
@@ -230,18 +232,6 @@ const DeadHash = () => {
               >
                 Installer
               </Button>
-              <Button
-                component="a"
-                href="https://github.com/CodeDead/DeadHash-js/releases/download/v2.2.3/DeadHash.2.2.3.exe"
-                target="_blank"
-                rel="noreferrer noopener"
-                leftSection={<IconZip size={20} />}
-                fullWidth
-                mt={10}
-                size="md"
-              >
-                Portable
-              </Button>
             </Grid.Col>
             <Grid.Col span={{ base: 12, md: 4, lg: 4 }}>
               <Center>
@@ -249,7 +239,7 @@ const DeadHash = () => {
               </Center>
               <Button
                 component="a"
-                href="https://github.com/CodeDead/DeadHash-js/releases/download/v2.2.3/DeadHash-2.2.3.AppImage"
+                href="https://github.com/CodeDead/DeadHash-js/releases/download/v3.0.0/DeadHash_3.0.0_amd64.AppImage"
                 target="_blank"
                 rel="noreferrer noopener"
                 leftSection={<IconTerminal2 size={20} />}
@@ -257,6 +247,22 @@ const DeadHash = () => {
                 size="md"
               >
                 AppImage
+              </Button>
+            </Grid.Col>
+            <Grid.Col span={{ base: 12, md: 12, lg: 12 }}>
+              <Center>
+                <Text size="lg">macOS</Text>
+              </Center>
+              <Button
+                component="a"
+                href="https://github.com/CodeDead/DeadHash-js/releases/download/v3.0.0/DeadHash_3.0.0_aarch64.dmg"
+                target="_blank"
+                rel="noreferrer noopener"
+                leftSection={<IconBrandFinder size={20} />}
+                fullWidth
+                size="md"
+              >
+                dmg
               </Button>
             </Grid.Col>
           </Grid>

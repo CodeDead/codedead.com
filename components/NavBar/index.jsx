@@ -1,19 +1,11 @@
 import React, { useContext, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import {
-  IconArticle,
-  IconChevronDown,
-  IconCoin,
-  IconHome,
-  IconInfoCircle,
-  IconLockSquare,
-  IconMail,
-  IconTool,
-} from '@tabler/icons-react';
+import { IconArticle, IconChevronDown, IconCoin, IconHome, IconInfoCircle, IconLockSquare, IconMail, IconTool } from '@tabler/icons-react';
 import { Badge, Box, Collapse, Divider, Group, ScrollArea } from '@mantine/core';
 import { MainContext } from '../../contexts/MainContextProvider';
 import classes from './navbar.module.css';
+
 
 const NavBar = () => {
   const router = useRouter();
@@ -75,6 +67,9 @@ const NavBar = () => {
                 router.push('/software/deadhash');
               }}
             >
+              <Badge color="orange" style={{ float: 'right' }}>
+                Updated
+              </Badge>
               <span>DeadHash</span>
             </Link>
             <Link
@@ -147,9 +142,6 @@ const NavBar = () => {
                 router.push('/software/opal');
               }}
             >
-              <Badge color="orange" style={{ float: 'right' }}>
-                Updated
-              </Badge>
               <span>Opal</span>
             </Link>
             <Link
