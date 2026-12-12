@@ -3,22 +3,22 @@
     "win32": {
       "version": {
         "majorVersion": 3,
-        "minorVersion": 0,
+        "minorVersion": 1,
         "buildVersion": 0,
         "revisionVersion": 0
       },
-      "updateUrl": "https://github.com/CodeDead/DeadHash-js/releases/download/v3.0.0/DeadHash_3.0.0_x64-setup.exe",
-      "infoUrl": "https://codedead.com/blog/2026/12/06/deadhash-3.0.0"
+      "updateUrl": "https://github.com/CodeDead/DeadHash-js/releases/download/v3.1.0/DeadHash_3.1.0_x64-setup.exe",
+      "infoUrl": "https://codedead.com/blog/2026/12/12/deadhash-3.1.0"
     },
     "linux": {
       "version": {
         "majorVersion": 3,
-        "minorVersion": 0,
+        "minorVersion": 1,
         "buildVersion": 0,
         "revisionVersion": 0
       },
-      "updateUrl": "https://github.com/CodeDead/DeadHash-js/releases/download/v3.0.0/DeadHash_3.0.0_amd64.AppImage",
-      "infoUrl": "https://codedead.com/blog/2026/12/06/deadhash-3.0.0"
+      "updateUrl": "https://github.com/CodeDead/DeadHash-js/releases/download/v3.1.0/DeadHash_3.1.0_amd64.AppImage",
+      "infoUrl": "https://codedead.com/blog/2026/12/12/deadhash-3.1.0"
     }
   },
   "appUrl": "https://codedead.com/software/deadhash"

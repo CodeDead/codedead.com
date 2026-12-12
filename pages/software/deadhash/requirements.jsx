@@ -139,7 +139,7 @@ const DeadHashRequirements = () => {
             <Grid.Col span={{ base: 12, md: 4, lg: 4 }}>
               <Button
                 component="a"
-                href="https://www.virustotal.com/gui/file/582f1d60655a8debc4d157d41d2ca8f07c52b883395697ae6149de288c7eeb20?nocache=1"
+                href="https://www.virustotal.com/gui/file/5bffedcae81fc62396b33a669fdd29484ed6703e5d689fada07daf6fba39a663?nocache=1"
                 target="_blank"
                 rel="noreferrer noopener"
                 fullWidth
@@ -151,7 +151,7 @@ const DeadHashRequirements = () => {
             <Grid.Col span={{ base: 12, md: 4, lg: 4 }}>
               <Button
                 component="a"
-                href="https://www.virustotal.com/gui/file/050fa100fa6615b21e27e8d6fa023350255726906cbeb6346e3ac731b94eb00f?nocache=1"
+                href="https://www.virustotal.com/gui/file/8d73815ad3128e70b47210220cf2f951cc2d9cc43b4095e4035ddbd3640115c7?nocache=1"
                 target="_blank"
                 rel="noreferrer noopener"
                 fullWidth
@@ -163,7 +163,7 @@ const DeadHashRequirements = () => {
             <Grid.Col span={{ base: 12, md: 4, lg: 4 }}>
               <Button
                 component="a"
-                href="https://www.virustotal.com/gui/file/3eb586fc1c84fe52bffe6ad24cb4e9ebeb5c850033ff3960fb07da35221bda5e?nocache=1"
+                href="https://www.virustotal.com/gui/file/dca47ed7816435aa1328f720ddaa80f2010aa0049ad7666355ce196354925b60?nocache=1"
                 target="_blank"
                 rel="noreferrer noopener"
                 fullWidth

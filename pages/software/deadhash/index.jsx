@@ -223,7 +223,7 @@ const DeadHash = () => {
               </Center>
               <Button
                 component="a"
-                href="https://github.com/CodeDead/DeadHash-js/releases/download/v3.0.0/DeadHash_3.0.0_x64-setup.exe"
+                href="https://github.com/CodeDead/DeadHash-js/releases/download/v3.1.0/DeadHash_3.1.0_x64-setup.exe"
                 target="_blank"
                 rel="noreferrer noopener"
                 leftSection={<IconBrandWindows size={20} />}
@@ -239,7 +239,7 @@ const DeadHash = () => {
               </Center>
               <Button
                 component="a"
-                href="https://github.com/CodeDead/DeadHash-js/releases/download/v3.0.0/DeadHash_3.0.0_amd64.AppImage"
+                href="https://github.com/CodeDead/DeadHash-js/releases/download/v3.1.0/DeadHash_3.1.0_amd64.AppImage"
                 target="_blank"
                 rel="noreferrer noopener"
                 leftSection={<IconTerminal2 size={20} />}
@@ -255,7 +255,7 @@ const DeadHash = () => {
               </Center>
               <Button
                 component="a"
-                href="https://github.com/CodeDead/DeadHash-js/releases/download/v3.0.0/DeadHash_3.0.0_aarch64.dmg"
+                href="https://github.com/CodeDead/DeadHash-js/releases/download/v3.1.0/DeadHash_3.1.0_aarch64.dmg"
                 target="_blank"
                 rel="noreferrer noopener"
                 leftSection={<IconBrandFinder size={20} />}
@@ -275,21 +275,22 @@ const DeadHash = () => {
 
           <Card shadow="sm" padding="lg" radius="md" mt={20} withBorder>
             <Text fw={500} size="lg">
-              A handy document hasher
+              Calculate and compare file and text hashes with a fast, portable utility.
             </Text>
             <Text size="md" mt={10}>
-              "All things considered, DeadHash proves to be a practical and useful application that
-              can successfully calculate hash strings for your files or compare them to discover if
-              they have been modified or not."
+              "DeadHash is a free, open-source utility for calculating and verifying file and text
+              hashes and checksums. Its redesigned interface is backed by a Rust engine and supports
+              parallel, multi-core file hashing with progress information. You can compare
+              calculated hashes, copy results, and look up file hashes with VirusTotal."
             </Text>
             <Text size="md" mt={10}>
               -{' '}
               <a
-                href="https://www.softpedia.com/get/Security/Security-Related/DeadHash.shtml"
+                href="https://www.oldergeeks.com/downloads/file.php?id=5095"
                 target="_blank"
                 rel="noreferrer noopener"
               >
-                Marina Dan, Softpedia
+                Randy and Deanna (The Older Geeks)
               </a>
             </Text>
           </Card>
